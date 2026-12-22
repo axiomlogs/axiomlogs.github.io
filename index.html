@@ -16,8 +16,8 @@ License: You must have a valid license from official store to legally use the th
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <!-- Title  -->
-    <title>Axiom Logs | ERP, AI &amp; ML, and Data Engineering</title>
-    <meta name="description" content="Enterprise ERP, AI & ML Development, and Data Engineering solutions by Axiom Logs.">
+    <title>Axiom Logs | ERP, AI, and Data Engineering</title>
+    <meta name="description" content="Enterprise ERP, AI and machine learning, and data engineering solutions from Axiom Logs.">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Axiom Logs | Enterprise Software Solutions">
@@ -62,14 +62,14 @@ License: You must have a valid license from official store to legally use the th
         .hover\:text-blue-700:hover { color:var(--theme-green) !important; }
         a:focus-visible, button:focus-visible { outline:3px solid rgba(4,170,109,.35); outline-offset:3px; }
         html { scroll-behavior:smooth; }
-        #hero {
+        #home {
             overflow:hidden;
             background:
                 radial-gradient(circle at 12% 25%, rgba(4,170,109,.12), transparent 28%),
                 radial-gradient(circle at 88% 70%, rgba(4,170,109,.08), transparent 25%),
                 #f9fbfa !important;
         }
-        #hero img { animation:hero-float 5s ease-in-out infinite; }
+        #home img { animation:home-float 5s ease-in-out infinite; }
         #services .wow > div,
         #portfolio .wow > div,
         #experience article > div {
@@ -103,13 +103,13 @@ License: You must have a valid license from official store to legally use the th
             vertical-align:middle;
         }
         @media (max-width:420px) {
-            .hero-actions .site-action { padding-left:12px !important; padding-right:12px !important; font-size:.8rem; }
-            .hero-actions svg { display:none; }
+            .home-actions .site-action { padding-left:12px !important; padding-right:12px !important; font-size:.8rem; }
+            .home-actions svg { display:none; }
         }
-        @keyframes hero-float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-9px); } }
+        @keyframes home-float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-9px); } }
         @media (prefers-reduced-motion:reduce) {
             html { scroll-behavior:auto; }
-            #hero img { animation:none; }
+            #home img { animation:none; }
             #services .wow > div, #portfolio .wow > div, #experience article > div, #team .wow img { transition:none; }
         }
         footer a:hover, footer a:focus-visible, .back-top:hover, .back-top:focus-visible { color:var(--theme-green) !important; }
@@ -123,15 +123,15 @@ License: You must have a valid license from official store to legally use the th
             header .main-nav > .container > div > .flex-row:last-child { width:100%; }
             #primary-navigation { position:absolute; top:100%; left:0; right:0; max-height:calc(100vh - 72px); overflow-y:auto; box-shadow:0 12px 24px rgba(20,38,31,.12); }
             #primary-navigation a { padding-top:.85rem; padding-bottom:.85rem; }
-            #hero { padding-top:7rem; }
+            #home { padding-top:7rem; }
         }
 
         @media (max-width:767px) {
             .section { scroll-margin-top:72px; }
-            #hero { padding-top:6.5rem !important; padding-bottom:3.5rem !important; }
-            #hero h1 { font-size:2.15rem; line-height:1.2; }
-            #hero p { font-size:1.05rem; }
-            #hero img { width:min(100%, 330px); margin:0 auto; }
+            #home { padding-top:6.5rem !important; padding-bottom:3.5rem !important; }
+            #home h1 { font-size:2.15rem; line-height:1.2; }
+            #home p { font-size:1.05rem; }
+            #home img { width:min(100%, 330px); margin:0 auto; }
             #services, #portfolio, #experience, #team { padding-top:3.75rem !important; padding-bottom:1.5rem !important; }
             #contact { padding-top:3.75rem !important; padding-bottom:3.75rem !important; }
             .section h2 { line-height:1.25; }
@@ -150,12 +150,12 @@ License: You must have a valid license from official store to legally use the th
         @media (max-width:479px) {
             header .text-4xl { font-size:1.7rem; }
             .menu-mobile { padding-left:.75rem; padding-right:.25rem; }
-            #hero h1 { font-size:1.85rem; }
-            #hero h1 br { display:none; }
-            #hero .mb-12 { margin-bottom:2rem; }
-            .hero-actions { gap:6px; width:100%; }
-            .hero-actions .site-action { flex:1 1 0; min-width:0; padding-left:8px !important; padding-right:8px !important; font-size:.72rem; }
-            .hero-actions svg { display:none; }
+            #home h1 { font-size:1.85rem; }
+            #home h1 br { display:none; }
+            #home .mb-12 { margin-bottom:2rem; }
+            .home-actions { gap:6px; width:100%; }
+            .home-actions .site-action { flex:1 1 0; min-width:0; padding-left:8px !important; padding-right:8px !important; font-size:.72rem; }
+            .home-actions svg { display:none; }
             #team .flex-shrink.w-2\/3 { width:100%; }
             #team .wow img { width:143px; }
             #contact .site-action { width:100%; padding-left:1rem !important; padding-right:1rem !important; }
@@ -222,7 +222,7 @@ License: You must have a valid license from official store to legally use the th
                             class="navbar bg-white lg:bg-transparent w-full hidden text-center lg:text-left lg:flex lg:flex-row text-gray-900 text-sm items-center font-bold">
                         <li class="relative hover:text-black">
                             <a class="active block py-3 lg:py-7 px-6 border-b-2 border-transparent"
-                               href="#hero">Home</a>
+                               href="#home">Home</a>
                         </li>
                         <li class="relative hover:text-black">
                             <a class="block py-3 lg:py-7 px-6 border-b-2 border-transparent" href="#services">What
@@ -230,7 +230,7 @@ License: You must have a valid license from official store to legally use the th
                         </li>
                         <li class="relative hover:text-black">
                             <a class="block py-3 lg:py-7 px-6 border-b-2 border-transparent" href="#portfolio">Our
-                                works</a>
+                                work</a>
                         </li>
                         <li class="relative hover:text-black">
                             <a class="block py-3 lg:py-7 px-6 border-b-2 border-transparent"
@@ -252,13 +252,13 @@ License: You must have a valid license from official store to legally use the th
 
 <!-- =========={ MAIN }==========  -->
 <main id="content">
-    <!-- hero start -->
-    <div id="hero" class="section relative z-0 py-16 md:pt-32 md:pb-20 bg-gray-50">
+    <!-- Home start -->
+    <div id="home" class="section relative z-0 py-16 md:pt-32 md:pb-20 bg-gray-50">
         <div class="container xl:max-w-6xl mx-auto px-4">
             <div class="flex flex-wrap flex-row -mx-4 justify-center">
                 <!-- content -->
                 <div class="flex-shrink max-w-full px-4 sm:px-12 lg:px-18 w-full sm:w-9/12 lg:w-1/2 self-center">
-                    <img src="src/img/dummy/hero.svg" class="w-full max-w-full h-auto"
+                    <img src="src/img/dummy/home.svg" class="w-full max-w-full h-auto"
                          width="406" height="306" fetchpriority="high"
                          alt="Enterprise software, automation, and data engineering illustration">
                 </div><!-- end content -->
@@ -276,7 +276,7 @@ License: You must have a valid license from official store to legally use the th
                                 Custom ERP, AI, and data platforms that streamline operations, improve accuracy, and support sustainable growth.
                             </p>
                         </div>
-                        <div class="hero-actions flex flex-nowrap justify-center lg:justify-start gap-3">
+                        <div class="home-actions flex flex-nowrap justify-center lg:justify-start gap-3">
                         <a class="site-action py-2 px-4 sm:px-10 inline-flex whitespace-nowrap text-center leading-normal text-gray-900 bg-white border-b border-gray-100 hover:text-black hover:ring-0 focus:outline-none focus:ring-0"
                            href="#contact" data-conversion="consultation_click">
                             <svg xmlns="http://www.w3.org/2000/svg" class="inline-block mr-1" width="1.5rem"
@@ -312,7 +312,7 @@ License: You must have a valid license from official store to legally use the th
                 </div>
             </div>
         </div>
-    </div><!-- end Hero -->
+    </div><!-- end Home -->
 
     <!-- start services (shortened to 3 core pillars) -->
     <div id="services" class="section relative pt-20 pb-8 md:pt-16 md:pb-0 bg-white">
@@ -365,8 +365,8 @@ License: You must have a valid license from official store to legally use the th
                                 <path d="M1.5 1.5A.5.5 0 0 1 2 1h12a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.128.334L10 8.692V13.5a.5.5 0 0 1-.342.474l-3 1A.5.5 0 0 1 6 14.5V8.692L1.628 3.834A.5.5 0 0 1 1.5 3.5v-2z"/>
                             </svg>
                         </div>
-                        <h3 class="text-lg leading-normal mb-2 font-semibold text-black">AI &amp; Data Intelligence</h3>
-                        <p class="text-gray-500">Leverage machine learning and analytics to automate workflows and forecasting.</p>
+                        <h3 class="text-lg leading-normal mb-2 font-semibold text-black">AI &amp; Machine Learning</h3>
+                        <p class="text-gray-500">Apply machine learning and analytics to automate workflows and improve forecasting.</p>
                     </div>
                 </div>
 
@@ -396,7 +396,7 @@ License: You must have a valid license from official store to legally use the th
 
             <!-- Heading start -->
             <header class="text-center mx-auto mb-12 lg:px-20">
-                <h2 class="text-2xl leading-normal mb-2 font-bold text-black">Our Works</h2>
+                <h2 class="text-2xl leading-normal mb-2 font-bold text-black">Our Work</h2>
                 <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 60"
                      style="margin:0 auto;height:35px;">
                     <circle cx="50.1" cy="30.4" r="5" class="stroke-primary"
@@ -437,7 +437,7 @@ License: You must have a valid license from official store to legally use the th
                                  class="w-full h-auto transform duration-500 hover:scale-105" alt="AI and ML Development project screenshot">
                         </a>
                         <div class="py-5">
-                            <h3 class="text-lg font-semibold text-black">AI &amp; ML Development</h3>
+                            <h3 class="text-lg font-semibold text-black">AI &amp; Machine Learning</h3>
                             <p class="text-gray-500">Intelligent models and automation</p>
                         </div>
                     </div>
@@ -472,7 +472,7 @@ License: You must have a valid license from official store to legally use the th
                 </h2>
                 <p class="text-gray-500 leading-relaxed text-lg mx-auto max-w-4xl">
                     More than a decade of hands-on experience designing, engineering, deploying, and supporting
-                    business-critical ERP platforms for real estate, construction, and project-management organizations.
+                    business-critical ERP platforms for real estate, construction, architecture, and project management.
                 </p>
             </header>
 
@@ -493,7 +493,7 @@ License: You must have a valid license from official store to legally use the th
                         <ul class="text-sm text-gray-500 leading-relaxed space-y-2">
                             <li class="flex"><span class="text-blue-700 mr-2" aria-hidden="true">&#10003;</span>Projects, procurement, inventory, and sales</li>
                             <li class="flex"><span class="text-blue-700 mr-2" aria-hidden="true">&#10003;</span>CRM, HR, payroll, accounts, and finance</li>
-                            <li class="flex"><span class="text-blue-700 mr-2" aria-hidden="true">&#10003;</span>Architecture, deployment, and production support</li>
+                            <li class="flex"><span class="text-blue-700 mr-2" aria-hidden="true">&#10003;</span>System architecture, deployment, and production support</li>
                         </ul>
                     </div>
                 </article>
@@ -514,7 +514,7 @@ License: You must have a valid license from official store to legally use the th
                         <ul class="text-sm text-gray-500 leading-relaxed space-y-2">
                             <li class="flex"><span class="text-blue-700 mr-2" aria-hidden="true">&#10003;</span>Projects, procurement, inventory, and sales</li>
                             <li class="flex"><span class="text-blue-700 mr-2" aria-hidden="true">&#10003;</span>CRM, HR, payroll, accounts, and finance</li>
-                            <li class="flex"><span class="text-blue-700 mr-2" aria-hidden="true">&#10003;</span>Architecture, deployment, and production support</li>
+                            <li class="flex"><span class="text-blue-700 mr-2" aria-hidden="true">&#10003;</span>System architecture, deployment, and production support</li>
                         </ul>
                     </div>
                 </article>
@@ -523,19 +523,19 @@ License: You must have a valid license from official store to legally use the th
                     <div class="h-full bg-white border border-gray-100 shadow-sm p-7 transform transition duration-300 ease-in-out hover:-translate-y-1 hover:shadow-lg">
                         <div class="mb-4 pb-3 border-b border-blue-700">
                             <p class="text-sm font-bold tracking-wider text-blue-700 mb-1">Case study 03</p>
-                            <p class="text-sm text-gray-500">Real estate &amp; construction ERP</p>
+                            <p class="text-sm text-gray-500">Architecture operations ERP</p>
                         </div>
-                        <h3 class="text-xl font-bold text-black mb-1">Innstar ERP</h3>
-                        <p class="text-sm font-semibold text-gray-800 mb-4">Real estate, construction &amp; project management</p>
+                        <h3 class="text-xl font-bold text-black mb-1">Volumezero ERP</h3>
+                        <p class="text-sm font-semibold text-gray-800 mb-4">Volumezero Limited</p>
                         <p class="text-gray-600 leading-relaxed mb-5">
-                            A full-module ERP for real estate development, construction operations, and project
-                            management, connecting core operational and financial processes.
+                            A custom ERP for Volumezero Limited, founded by architect Mohammad Foyez Ullah, integrating
+                            HR, payroll, procurement, finance, and project operations.
                         </p>
                         <h4 class="text-sm font-bold tracking-wider text-gray-800 mb-3">Delivered capabilities</h4>
                         <ul class="text-sm text-gray-500 leading-relaxed space-y-2">
-                            <li class="flex"><span class="text-blue-700 mr-2" aria-hidden="true">&#10003;</span>Projects, procurement, inventory, and sales</li>
-                            <li class="flex"><span class="text-blue-700 mr-2" aria-hidden="true">&#10003;</span>CRM, HR, payroll, accounts, and finance</li>
-                            <li class="flex"><span class="text-blue-700 mr-2" aria-hidden="true">&#10003;</span>Architecture, deployment, and production support</li>
+                            <li class="flex"><span class="text-blue-700 mr-2" aria-hidden="true">&#10003;</span>HR, attendance, and payroll</li>
+                            <li class="flex"><span class="text-blue-700 mr-2" aria-hidden="true">&#10003;</span>Procurement, vendors, and expense approvals</li>
+                            <li class="flex"><span class="text-blue-700 mr-2" aria-hidden="true">&#10003;</span>Finance, project tracking, and reporting</li>
                         </ul>
                     </div>
                 </article>
@@ -543,8 +543,8 @@ License: You must have a valid license from official store to legally use the th
 
             <aside class="mt-2 p-5 border-l-4 border-blue-700 bg-white text-sm text-gray-500 leading-relaxed">
                 <strong class="block text-gray-800 mb-1">Professional experience attribution</strong>
-                These platforms were developed and maintained at B2B Solutions during our founder's previous
-                professional engagement. They are shown to demonstrate individual technical experience; ownership,
+                These platforms were developed and maintained during our founder's previous role at B2B Solutions.
+                They are shown to demonstrate individual technical experience; ownership,
                 intellectual property, and client relationships remain with their respective owners.
             </aside>
         </div>
@@ -577,7 +577,7 @@ License: You must have a valid license from official store to legally use the th
                         <div class="relative overflow-hidden px-6">
                             <img src="src/img/dummy/avatar3.png" loading="lazy" decoding="async" width="143" height="143"
                                  class="max-w-full h-auto mx-auto rounded-full bg-gray-50 grayscale"
-                                 alt="title image">
+                                 alt="Rumana Khatun">
                         </div>
                         <div class="pt-6 text-center">
                             <p class="text-lg leading-normal font-bold mb-1">Rumana Khatun</p>
@@ -608,7 +608,7 @@ License: You must have a valid license from official store to legally use the th
                         <div class="relative overflow-hidden px-6">
                             <img src="src/img/dummy/avatar1.png" loading="lazy" decoding="async" width="143" height="143"
                                  class="max-w-full h-auto mx-auto rounded-full bg-gray-50 grayscale"
-                                 alt="title image">
+                                 alt="Hasan Imam">
                         </div>
                         <div class="pt-6 text-center">
                             <p class="text-lg leading-normal font-bold mb-1">Hasan Imam</p>
@@ -642,7 +642,7 @@ License: You must have a valid license from official store to legally use the th
                         <div class="relative overflow-hidden px-6">
                             <img src="src/img/dummy/avatar2.png" loading="lazy" decoding="async" width="143" height="143"
                                  class="max-w-full h-auto mx-auto rounded-full bg-gray-50 grayscale"
-                                 alt="title image">
+                                 alt="Abu Sayeed">
                         </div>
                         <div class="pt-6 text-center">
                             <p class="text-lg leading-normal font-bold mb-1">Abu Sayeed</p>
@@ -674,11 +674,11 @@ License: You must have a valid license from official store to legally use the th
                         <div class="relative overflow-hidden px-6">
                             <img src="src/img/dummy/avatar4.png" loading="lazy" decoding="async" width="143" height="143"
                                  class="max-w-full h-auto mx-auto rounded-full bg-gray-50 grayscale"
-                                 alt="title image">
+                                 alt="Mamun Ahammed">
                         </div>
                         <div class="pt-6 text-center">
                             <p class="text-lg leading-normal font-bold mb-1">Mamun Ahammed</p>
-                            <p class="text-gray-500 leading-relaxed font-light">CEO &amp; Founder</p>
+                            <p class="text-gray-500 leading-relaxed font-light">CEO and Founder</p>
                             <div class="hidden mt-2 mb-5 space-x-2" aria-hidden="true">
                                 <a class="hover:text-blue-700" aria-label="Twitter link" href="#">
                                     <svg xmlns="http://www.w3.org/2000/svg" class="inline-block" width="1rem" height="1rem" viewBox="0 0 512 512">
@@ -713,7 +713,7 @@ License: You must have a valid license from official store to legally use the th
                 <line x1="45.1" y1="30.4" x2="0" y2="30.4" class="stroke-primary" style="stroke-width:2;"></line>
             </svg>
             <p class="text-gray-500 leading-relaxed font-light text-xl mx-auto pb-6">
-                Ready to discuss ERP Development, AI &amp; ML Development, or Data Engineering?
+                Ready to discuss ERP development, AI and machine learning, or data engineering?
             </p>
             <a class="site-action py-2 px-10 inline-flex text-center leading-normal text-gray-100 bg-black border-b border-gray-800 hover:text-white"
                href="mailto:axiomlogs360@gmail.com?subject=Project%20consultation" data-conversion="email_click">
@@ -734,7 +734,7 @@ License: You must have a valid license from official store to legally use the th
                     <div class="flex items-center mb-2">
                         <span class="text-3xl leading-normal mb-2 font-bold text-gray-800 mt-2">Axiom Logs</span>
                     </div>
-                    <p>Enterprise ERP Development, AI &amp; ML Development, and Data Engineering.</p>
+                    <p>Enterprise ERP, AI and machine learning, and data engineering solutions.</p>
                     <div class="mt-5 space-x-5 text-sm">
                         <a href="privacy.html" class="hover:text-gray-800">Privacy Policy</a>
                         <a href="terms.html" class="hover:text-gray-800">Terms of Use</a>
@@ -782,7 +782,7 @@ License: You must have a valid license from official store to legally use the th
         <div class="container xl:max-w-6xl mx-auto px-4 py-4 border-t border-gray-200 border-opacity-10">
             <div class="row">
                 <div class="col-12 col-md text-center">
-                    <p class="d-block my-3">Copyright Â© Axiom Logs 2026 | All rights reserved.</p>
+                    <p class="d-block my-3">Copyright &copy; Axiom Logs 2026 | All rights reserved.</p>
                 </div>
             </div>
         </div>
@@ -792,7 +792,7 @@ License: You must have a valid license from official store to legally use the th
 <!-- =========={ SCROLL TO TOP }==========  -->
 <a href="#"
    class="back-top fixed p-4 rounded bg-gray-100 border border-gray-100 text-gray-500 dark:bg-gray-900 dark:border-gray-800 right-4 bottom-4 hidden"
-   aria-label="Scroll To Top">
+   aria-label="Scroll to top">
     <svg width="1rem" height="1rem" viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
         <path fill-rule="evenodd" d="M8 3.5a.5.5 0 01.5.5v9a.5.5 0 01-1 0V4a.5.5 0 01.5-.5z" clip-rule="evenodd"></path>
         <path fill-rule="evenodd" d="M7.646 2.646a.5.5 0 01.708 0l3 3a.5.5 0 01-.708.708L8 3.707 5.354 6.354a.5.5 0 11-.708-.708l3-3z" clip-rule="evenodd"></path>
